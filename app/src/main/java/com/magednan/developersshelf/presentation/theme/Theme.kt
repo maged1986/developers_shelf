@@ -1,4 +1,4 @@
-package com.magednan.developersshelf.ui.theme
+package com.magednan.developersshelf.presentation.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.ksp)
+    alias(libs.plugins.detekt)
 }
 
 android {
@@ -36,6 +37,14 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+    subprojects {
+        tasks.withType<dev.detekt.gradle.Detekt>().configureEach {
+            reports {
+                sarif.required.set(true)
+                html.required.set(true)
+            }
+        }
     }
 }
 

@@ -3,12 +3,13 @@ name: Detekt Analysis
 
 on:
   push:
-    branches: [main, develop]
-  pull_request:
-  
-    branches: [main, develop]
-  workflow_dispatch:
+    branches: [master]
 
+  pull_request:
+    branches: [master]
+
+  workflow_dispatch:
+  
 jobs:
   detekt:
     runs-on: ubuntu-latest

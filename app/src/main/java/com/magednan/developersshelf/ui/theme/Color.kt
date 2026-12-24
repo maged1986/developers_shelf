@@ -1,4 +1,4 @@
-package com.maged_nan.developersshelf.ui.theme
+package com.magednan.developersshelf.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

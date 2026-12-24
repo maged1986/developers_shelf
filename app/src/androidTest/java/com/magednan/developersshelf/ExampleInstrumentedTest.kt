@@ -1,4 +1,4 @@
-package com.maged_nan.developersshelf
+package com.magednan.developersshelf
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

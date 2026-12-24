@@ -1,4 +1,4 @@
-package com.maged_nan.developersshelf
+package com.magednan.developersshelf
 
 import org.junit.Test
 

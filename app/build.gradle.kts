@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.maged_nan.developersshelf"
+    namespace = "com.magednan.developersshelf"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1

@@ -1,4 +1,4 @@
-package com.maged_nan.developersshelf
+package com.magednan.developersshelf
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.maged_nan.developersshelf.ui.theme.DevelopersShelfTheme
+import com.magednan.developersshelf.ui.theme.DevelopersShelfTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

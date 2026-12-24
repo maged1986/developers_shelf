@@ -35,4 +35,3 @@ jobs:
           name: detekt-reports
           path: '**/build/reports/detekt/'
           if-no-files-found: ignore
-cho test, and deploy your project.

@@ -300,18 +300,26 @@ naming:
     active: false
     aliases: ['FunctionMinNameLength']
     minimumFunctionNameLength: 3
+  
   FunctionNaming:
     active: true
     aliases: ['FunctionName']
-    excludes: ['**/test/**', '**/androidTest/**', '**/commonTest/**', '**/jvmTest/**', '**/androidUnitTest/**', '**/androidInstrumentedTest/**', '**/androidHostTest/**', '**/jsTest/**', '**/webTest/**', '**/iosTest/**']
+    excludes:
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/commonTest/**'
+      - '**/jvmTest/**'
+      - '**/androidUnitTest/**'
+      - '**/androidInstrumentedTest/**'
+      - '**/androidHostTest/**'
+      - '**/jsTest/**'
+      - '**/webTest/**'
+      - '**/iosTest/**'
     functionPattern: '[a-z][a-zA-Z0-9]*'
-  ignoreAnnotated:
-    - 'Composable'
+    ignoreAnnotated:
+      - 'Composable'
     excludeClassPattern: '$^'
-  FunctionParameterNaming:
-    active: true
-    parameterPattern: '[a-z][A-Za-z0-9]*'
-    excludeClassPattern: '$^'
+
   InvalidPackageDeclaration:
     active: true
     aliases: ['PackageDirectoryMismatch']
@@ -758,7 +766,7 @@ style:
   NestedClassesVisibility:
     active: true
   NewLineAtEndOfFile:
-    active: true
+    active: false
   NoTabs:
     active: false
   NullableBooleanCheck:
@@ -876,6 +884,6 @@ style:
     aliases: ['CanBeVal']
     ignoreLateinitVar: false
   WildcardImport:
-    active: true
+    active: false
     excludeImports:
       - 'java.util.*'

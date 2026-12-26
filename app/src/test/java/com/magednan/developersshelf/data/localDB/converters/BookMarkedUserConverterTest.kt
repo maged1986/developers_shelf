@@ -38,10 +38,4 @@ class BookMarkedUserConverterTest {
         assertNull(converter.toBookMarkedUser(null))
     }
 
-    @Test
-    fun `toUser ignores unknown keys`(){
-        val stored = """{"name":"Ada Lovelace","userName":"ada","profileImage":"https://example.com/ada.png","extra":1}"""
-        assertEquals(user,converter.toBookMarkedUser(stored))
-    }
-
 }

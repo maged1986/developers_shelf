@@ -5,6 +5,7 @@ import androidx.paging.Pager
 import androidx.paging.PagingConfig
 import androidx.paging.PagingData
 import androidx.paging.map
+import coil.network.HttpException
 import com.magednan.developersshelf.comman.utils.DataState
 import com.magednan.developersshelf.data.localDB.db.PostsDB
 import com.magednan.developersshelf.data.localDB.entities.CachedPost
@@ -53,7 +54,7 @@ class PostsRepoImpl(
             val post = detailDto.toCachedPosts().toDomainPost()
                 .copy(bodyMarkdown = detailDto.bodyMarkdown)
             DataState.Success(post)
-        } catch (e: Exception) {
+        } catch (e: HttpException) {
             DataState.Error(e.localizedMessage ?: "Unable to load post details")
         }
     }
